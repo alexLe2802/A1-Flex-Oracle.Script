@@ -1,0 +1,25 @@
+# Secrets, keys, and local configs
+*.pem
+*.key
+*.pub
+.env
+.env.*
+config.json
+oci_config
+
+# Runtime logs and locks
+*.log
+*.lock
+
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
